@@ -8,12 +8,12 @@
    "sourceUrl": "https://www2.nrcan.gc.ca/eneene/sources/pripri/prices_bycity_e.cfm",
    "national": {
     "name": "Canada",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "prices": {
-     "regular": 1.522,
-     "midgrade": 1.728,
-     "premium": 1.813,
-     "diesel": 2.214
+     "regular": 1.547,
+     "midgrade": 1.75,
+     "premium": 1.841,
+     "diesel": 2.186
     }
    },
    "cities": [
@@ -22,12 +22,12 @@
      "region": "BC",
      "lat": 49.0504,
      "lon": -122.3045,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.57,
-      "midgrade": 1.696,
-      "premium": 1.813,
-      "diesel": 2.274
+      "regular": 1.623,
+      "midgrade": 1.789,
+      "premium": 1.872,
+      "diesel": 2.245
      }
     },
     {
@@ -35,12 +35,12 @@
      "region": "ON",
      "lat": 44.3894,
      "lon": -79.6903,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.495,
-      "midgrade": 1.713,
-      "premium": 1.808,
-      "diesel": 2.154
+      "regular": 1.528,
+      "midgrade": 1.731,
+      "premium": 1.835,
+      "diesel": 2.133
      }
     },
     {
@@ -48,12 +48,12 @@
      "region": "NB",
      "lat": 47.6186,
      "lon": -65.6509,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.508,
-      "midgrade": 1.669,
-      "premium": 1.819,
-      "diesel": 2.251
+      "regular": 1.515,
+      "midgrade": 1.676,
+      "premium": 1.826,
+      "diesel": 2.239
      }
     },
     {
@@ -61,12 +61,12 @@
      "region": "MB",
      "lat": 49.8485,
      "lon": -99.9501,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.402,
-      "midgrade": 1.554,
-      "premium": 1.675,
-      "diesel": 2.102
+      "regular": 1.332,
+      "midgrade": 1.489,
+      "premium": 1.595,
+      "diesel": 2.087
      }
     },
     {
@@ -74,12 +74,12 @@
      "region": "ON",
      "lat": 43.1394,
      "lon": -80.2644,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.492,
-      "midgrade": 1.696,
-      "premium": 1.789,
-      "diesel": 2.137
+      "regular": 1.508,
+      "midgrade": 1.712,
+      "premium": 1.805,
+      "diesel": 2.093
      }
     },
     {
@@ -87,12 +87,12 @@
      "region": "AB",
      "lat": 51.0447,
      "lon": -114.0719,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.297,
-      "midgrade": 1.481,
-      "premium": 1.552,
-      "diesel": 1.873
+      "regular": 1.328,
+      "midgrade": 1.503,
+      "premium": 1.588,
+      "diesel": 1.84
      }
     },
     {
@@ -100,12 +100,12 @@
      "region": "NB",
      "lat": 48.0055,
      "lon": -66.6727,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.54,
-      "midgrade": 1.68,
-      "premium": 1.82,
-      "diesel": 2.265
+      "regular": 1.535,
+      "midgrade": 1.666,
+      "premium": 1.797,
+      "diesel": 2.268
      }
     },
     {
@@ -113,11 +113,11 @@
      "region": "PE",
      "lat": 46.2382,
      "lon": -63.1311,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.517,
-      "midgrade": 1.613,
-      "premium": 1.699,
+      "regular": 1.54,
+      "midgrade": 1.636,
+      "premium": 1.721,
       "diesel": 2.17
      }
     },
@@ -126,12 +126,12 @@
      "region": "QC",
      "lat": 48.428,
      "lon": -71.068,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.442,
-      "midgrade": 1.66,
-      "premium": 1.712,
-      "diesel": 2.553
+      "regular": 1.427,
+      "midgrade": 1.646,
+      "premium": 1.693,
+      "diesel": 2.549
      }
     },
     {
@@ -139,11 +139,11 @@
      "region": "NL",
      "lat": 48.95,
      "lon": -57.9522,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.617,
-      "midgrade": 1.647,
-      "premium": 1.673,
+      "regular": 1.621,
+      "midgrade": 1.651,
+      "premium": 1.681,
       "diesel": 2.22
      }
     },
@@ -152,11 +152,11 @@
      "region": "QC",
      "lat": 45.8838,
      "lon": -72.4843,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.576,
-      "midgrade": 1.8,
-      "premium": 1.848,
+      "regular": 1.569,
+      "midgrade": 1.793,
+      "premium": 1.841,
       "diesel": 2.549
      }
     },
@@ -165,12 +165,12 @@
      "region": "AB",
      "lat": 53.5461,
      "lon": -113.4938,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.275,
-      "midgrade": 1.455,
-      "premium": 1.547,
-      "diesel": 1.895
+      "regular": 1.205,
+      "midgrade": 1.403,
+      "premium": 1.477,
+      "diesel": 1.913
      }
     },
     {
@@ -178,12 +178,12 @@
      "region": "NB",
      "lat": 47.3737,
      "lon": -68.3251,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.513,
-      "midgrade": 1.688,
-      "premium": 1.854,
-      "diesel": 2.252
+      "regular": 1.507,
+      "midgrade": 1.638,
+      "premium": 1.769,
+      "diesel": 2.262
      }
     },
     {
@@ -191,12 +191,12 @@
      "region": "BC",
      "lat": 56.2524,
      "lon": -120.8466,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.475,
-      "midgrade": 1.604,
-      "premium": 1.725,
-      "diesel": 2.201
+      "regular": 1.459,
+      "midgrade": 1.584,
+      "premium": 1.713,
+      "diesel": 2.177
      }
     },
     {
@@ -204,12 +204,12 @@
      "region": "NB",
      "lat": 45.9636,
      "lon": -66.6431,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.519,
-      "midgrade": 1.677,
-      "premium": 1.838,
-      "diesel": 2.244
+      "regular": 1.516,
+      "midgrade": 1.645,
+      "premium": 1.778,
+      "diesel": 2.247
      }
     },
     {
@@ -217,11 +217,11 @@
      "region": "NL",
      "lat": 48.9569,
      "lon": -54.6089,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.644,
-      "midgrade": 1.674,
-      "premium": 1.698,
+      "regular": 1.649,
+      "midgrade": 1.679,
+      "premium": 1.709,
       "diesel": 2.211
      }
     },
@@ -230,7 +230,7 @@
      "region": "QC",
      "lat": 48.8316,
      "lon": -64.4869,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.659,
       "midgrade": 1.863,
@@ -243,12 +243,12 @@
      "region": "QC",
      "lat": 45.4765,
      "lon": -75.7013,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.41,
-      "midgrade": 1.631,
-      "premium": 1.68,
-      "diesel": 2.525
+      "regular": 1.447,
+      "midgrade": 1.667,
+      "premium": 1.716,
+      "diesel": 2.452
      }
     },
     {
@@ -256,12 +256,12 @@
      "region": "AB",
      "lat": 55.1707,
      "lon": -118.7947,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.333,
-      "midgrade": 1.504,
-      "premium": 1.595,
-      "diesel": 1.883
+      "regular": 1.325,
+      "midgrade": 1.5,
+      "premium": 1.59,
+      "diesel": 1.843
      }
     },
     {
@@ -269,12 +269,12 @@
      "region": "ON",
      "lat": 43.5448,
      "lon": -80.2482,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.518,
-      "midgrade": 1.736,
-      "premium": 1.821,
-      "diesel": 2.147
+      "regular": 1.538,
+      "midgrade": 1.756,
+      "premium": 1.841,
+      "diesel": 2.144
      }
     },
     {
@@ -282,12 +282,12 @@
      "region": "NS",
      "lat": 44.6488,
      "lon": -63.5752,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.507,
-      "midgrade": 1.609,
-      "premium": 1.681,
-      "diesel": 2.179
+      "regular": 1.54,
+      "midgrade": 1.634,
+      "premium": 1.702,
+      "diesel": 2.189
      }
     },
     {
@@ -295,12 +295,12 @@
      "region": "ON",
      "lat": 43.2557,
      "lon": -79.8711,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.514,
-      "midgrade": 1.719,
-      "premium": 1.813,
-      "diesel": 2.154
+      "regular": 1.535,
+      "midgrade": 1.74,
+      "premium": 1.834,
+      "diesel": 2.13
      }
     },
     {
@@ -308,12 +308,12 @@
      "region": "BC",
      "lat": 50.6745,
      "lon": -120.3273,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.636,
-      "midgrade": 1.779,
-      "premium": 1.899,
-      "diesel": 2.312
+      "regular": 1.533,
+      "midgrade": 1.736,
+      "premium": 1.796,
+      "diesel": 2.313
      }
     },
     {
@@ -321,12 +321,12 @@
      "region": "BC",
      "lat": 49.888,
      "lon": -119.496,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.649,
-      "midgrade": 1.809,
-      "premium": 1.906,
-      "diesel": 2.279
+      "regular": 1.634,
+      "midgrade": 1.786,
+      "premium": 1.891,
+      "diesel": 2.275
      }
     },
     {
@@ -334,12 +334,12 @@
      "region": "NS",
      "lat": 45.0771,
      "lon": -64.4958,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.513,
-      "midgrade": 1.626,
-      "premium": 1.697,
-      "diesel": 2.169
+      "regular": 1.546,
+      "midgrade": 1.659,
+      "premium": 1.727,
+      "diesel": 2.185
      }
     },
     {
@@ -347,12 +347,12 @@
      "region": "ON",
      "lat": 44.2312,
      "lon": -76.486,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.425,
-      "midgrade": 1.638,
-      "premium": 1.738,
-      "diesel": 2.126
+      "regular": 1.377,
+      "midgrade": 1.59,
+      "premium": 1.69,
+      "diesel": 2.072
      }
     },
     {
@@ -360,12 +360,12 @@
      "region": "ON",
      "lat": 43.4516,
      "lon": -80.4925,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.479,
-      "midgrade": 1.718,
-      "premium": 1.789,
-      "diesel": 2.139
+      "regular": 1.538,
+      "midgrade": 1.741,
+      "premium": 1.841,
+      "diesel": 2.089
      }
     },
     {
@@ -373,11 +373,11 @@
      "region": "NL",
      "lat": 52.9463,
      "lon": -66.9114,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.678,
-      "midgrade": 1.708,
-      "premium": 1.738,
+      "regular": 1.683,
+      "midgrade": 1.713,
+      "premium": 1.743,
       "diesel": 2.3
      }
     },
@@ -386,12 +386,12 @@
      "region": "AB",
      "lat": 49.6956,
      "lon": -112.8451,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.185,
-      "midgrade": 1.337,
-      "premium": 1.427,
-      "diesel": 2.032
+      "midgrade": 1.336,
+      "premium": 1.426,
+      "diesel": 2.012
      }
     },
     {
@@ -399,12 +399,12 @@
      "region": "AB",
      "lat": 53.2783,
      "lon": -110.0053,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.222,
-      "midgrade": 1.372,
-      "premium": 1.499,
-      "diesel": 1.999
+      "regular": 1.256,
+      "midgrade": 1.422,
+      "premium": 1.532,
+      "diesel": 2.004
      }
     },
     {
@@ -412,12 +412,12 @@
      "region": "ON",
      "lat": 42.9849,
      "lon": -81.2453,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.506,
-      "midgrade": 1.727,
-      "premium": 1.822,
-      "diesel": 2.143
+      "regular": 1.539,
+      "midgrade": 1.749,
+      "premium": 1.85,
+      "diesel": 2.125
      }
     },
     {
@@ -425,12 +425,12 @@
      "region": "NB",
      "lat": 47.0296,
      "lon": -65.5019,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.538,
-      "midgrade": 1.696,
-      "premium": 1.86,
-      "diesel": 2.258
+      "regular": 1.531,
+      "midgrade": 1.678,
+      "premium": 1.833,
+      "diesel": 2.266
      }
     },
     {
@@ -438,12 +438,12 @@
      "region": "NB",
      "lat": 46.0878,
      "lon": -64.7782,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.522,
-      "midgrade": 1.674,
-      "premium": 1.83,
-      "diesel": 2.245
+      "regular": 1.517,
+      "midgrade": 1.664,
+      "premium": 1.817,
+      "diesel": 2.247
      }
     },
     {
@@ -451,12 +451,12 @@
      "region": "QC",
      "lat": 45.5019,
      "lon": -73.5674,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.624,
-      "midgrade": 1.844,
-      "premium": 1.894,
-      "diesel": 2.516
+      "regular": 1.645,
+      "midgrade": 1.866,
+      "premium": 1.916,
+      "diesel": 2.489
      }
     },
     {
@@ -464,12 +464,12 @@
      "region": "SK",
      "lat": 50.3934,
      "lon": -105.5519,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.399,
       "midgrade": 1.564,
       "premium": 1.667,
-      "diesel": 2.189
+      "diesel": 2.169
      }
     },
     {
@@ -477,12 +477,12 @@
      "region": "NS",
      "lat": 45.5869,
      "lon": -62.6453,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.519,
-      "midgrade": 1.624,
-      "premium": 1.699,
-      "diesel": 2.196
+      "regular": 1.551,
+      "midgrade": 1.654,
+      "premium": 1.727,
+      "diesel": 2.213
      }
     },
     {
@@ -490,12 +490,12 @@
      "region": "ON",
      "lat": 46.3091,
      "lon": -79.4608,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.348,
-      "midgrade": 1.568,
-      "premium": 1.661,
-      "diesel": 2.148
+      "regular": 1.341,
+      "midgrade": 1.562,
+      "premium": 1.654,
+      "diesel": 2.138
      }
     },
     {
@@ -503,12 +503,12 @@
      "region": "ON",
      "lat": 43.8971,
      "lon": -78.8658,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.497,
-      "midgrade": 1.722,
-      "premium": 1.809,
-      "diesel": 2.159
+      "regular": 1.532,
+      "midgrade": 1.739,
+      "premium": 1.839,
+      "diesel": 2.138
      }
     },
     {
@@ -516,12 +516,12 @@
      "region": "ON",
      "lat": 45.4215,
      "lon": -75.6972,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.444,
-      "midgrade": 1.657,
-      "premium": 1.748,
-      "diesel": 2.208
+      "regular": 1.471,
+      "midgrade": 1.672,
+      "premium": 1.775,
+      "diesel": 2.17
      }
     },
     {
@@ -529,12 +529,12 @@
      "region": "ON",
      "lat": 44.3091,
      "lon": -78.3197,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.437,
-      "midgrade": 1.642,
-      "premium": 1.731,
-      "diesel": 2.213
+      "regular": 1.415,
+      "midgrade": 1.62,
+      "premium": 1.709,
+      "diesel": 2.207
      }
     },
     {
@@ -542,11 +542,11 @@
      "region": "SK",
      "lat": 53.2033,
      "lon": -105.7531,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.268,
-      "midgrade": 1.409,
-      "premium": 1.499,
+      "regular": 1.279,
+      "midgrade": 1.424,
+      "premium": 1.509,
       "diesel": 2.173
      }
     },
@@ -555,12 +555,12 @@
      "region": "BC",
      "lat": 53.9171,
      "lon": -122.7497,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.391,
       "midgrade": 1.569,
       "premium": 1.652,
-      "diesel": 2.299
+      "diesel": 2.317
      }
     },
     {
@@ -568,11 +568,11 @@
      "region": "QC",
      "lat": 46.8139,
      "lon": -71.208,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.568,
-      "midgrade": 1.789,
-      "premium": 1.832,
+      "regular": 1.564,
+      "midgrade": 1.784,
+      "premium": 1.83,
       "diesel": 2.552
      }
     },
@@ -581,12 +581,12 @@
      "region": "AB",
      "lat": 52.2681,
      "lon": -113.8112,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.183,
-      "midgrade": 1.321,
-      "premium": 1.453,
-      "diesel": 2.033
+      "regular": 1.237,
+      "midgrade": 1.407,
+      "premium": 1.516,
+      "diesel": 2.029
      }
     },
     {
@@ -594,12 +594,12 @@
      "region": "SK",
      "lat": 50.4452,
      "lon": -104.6189,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.479,
+      "regular": 1.475,
       "midgrade": 1.647,
       "premium": 1.748,
-      "diesel": 2.097
+      "diesel": 2.085
      }
     },
     {
@@ -607,12 +607,12 @@
      "region": "QC",
      "lat": 48.449,
      "lon": -68.523,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.564,
       "midgrade": 1.788,
       "premium": 1.836,
-      "diesel": 2.561
+      "diesel": 2.559
      }
     },
     {
@@ -620,12 +620,12 @@
      "region": "NB",
      "lat": 45.2733,
      "lon": -66.0633,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.514,
-      "midgrade": 1.665,
-      "premium": 1.831,
-      "diesel": 2.234
+      "regular": 1.511,
+      "midgrade": 1.66,
+      "premium": 1.825,
+      "diesel": 2.241
      }
     },
     {
@@ -633,12 +633,12 @@
      "region": "ON",
      "lat": 42.9745,
      "lon": -82.4066,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.439,
       "midgrade": 1.651,
       "premium": 1.743,
-      "diesel": 2.226
+      "diesel": 2.199
      }
     },
     {
@@ -646,12 +646,12 @@
      "region": "SK",
      "lat": 52.1332,
      "lon": -106.67,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.401,
-      "midgrade": 1.55,
-      "premium": 1.665,
-      "diesel": 2.11
+      "regular": 1.449,
+      "midgrade": 1.623,
+      "premium": 1.713,
+      "diesel": 2.089
      }
     },
     {
@@ -659,12 +659,12 @@
      "region": "ON",
      "lat": 46.5219,
      "lon": -84.3461,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.356,
       "midgrade": 1.561,
       "premium": 1.664,
-      "diesel": 2.359
+      "diesel": 2.345
      }
     },
     {
@@ -672,12 +672,12 @@
      "region": "QC",
      "lat": 45.4042,
      "lon": -71.8929,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.574,
-      "midgrade": 1.787,
-      "premium": 1.839,
-      "diesel": 2.549
+      "regular": 1.549,
+      "midgrade": 1.76,
+      "premium": 1.812,
+      "diesel": 2.536
      }
     },
     {
@@ -685,12 +685,12 @@
      "region": "ON",
      "lat": 43.1594,
      "lon": -79.2469,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.471,
-      "midgrade": 1.676,
-      "premium": 1.77,
-      "diesel": 2.149
+      "regular": 1.498,
+      "midgrade": 1.703,
+      "premium": 1.797,
+      "diesel": 2.112
      }
     },
     {
@@ -698,11 +698,11 @@
      "region": "NL",
      "lat": 47.5615,
      "lon": -52.7126,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.606,
-      "midgrade": 1.636,
-      "premium": 1.656,
+      "regular": 1.61,
+      "midgrade": 1.64,
+      "premium": 1.67,
       "diesel": 2.209
      }
     },
@@ -711,12 +711,12 @@
      "region": "ON",
      "lat": 46.4917,
      "lon": -80.993,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.32,
-      "midgrade": 1.582,
-      "premium": 1.629,
-      "diesel": 2.149
+      "regular": 1.244,
+      "midgrade": 1.455,
+      "premium": 1.554,
+      "diesel": 2.135
      }
     },
     {
@@ -724,12 +724,12 @@
      "region": "NB",
      "lat": 45.7226,
      "lon": -65.5105,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.516,
-      "midgrade": 1.681,
-      "premium": 1.842,
-      "diesel": 2.24
+      "regular": 1.514,
+      "midgrade": 1.645,
+      "premium": 1.776,
+      "diesel": 2.245
      }
     },
     {
@@ -737,12 +737,12 @@
      "region": "NS",
      "lat": 46.1368,
      "lon": -60.1942,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.527,
-      "midgrade": 1.621,
-      "premium": 1.687,
-      "diesel": 2.201
+      "regular": 1.559,
+      "midgrade": 1.651,
+      "premium": 1.714,
+      "diesel": 2.218
      }
     },
     {
@@ -750,12 +750,12 @@
      "region": "ON",
      "lat": 48.3809,
      "lon": -89.2477,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.407,
-      "midgrade": 1.62,
-      "premium": 1.713,
-      "diesel": 2.086
+      "regular": 1.415,
+      "midgrade": 1.632,
+      "premium": 1.721,
+      "diesel": 2.059
      }
     },
     {
@@ -763,12 +763,12 @@
      "region": "ON",
      "lat": 48.4758,
      "lon": -81.3305,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.599,
       "midgrade": 1.794,
       "premium": 1.882,
-      "diesel": 2.279
+      "diesel": 2.256
      }
     },
     {
@@ -776,12 +776,12 @@
      "region": "ON",
      "lat": 43.6532,
      "lon": -79.3832,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.514,
-      "midgrade": 1.727,
-      "premium": 1.825,
-      "diesel": 2.159
+      "regular": 1.541,
+      "midgrade": 1.75,
+      "premium": 1.855,
+      "diesel": 2.117
      }
     },
     {
@@ -789,12 +789,12 @@
      "region": "QC",
      "lat": 46.3432,
      "lon": -72.5421,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.55,
-      "midgrade": 1.77,
-      "premium": 1.814,
-      "diesel": 2.549
+      "regular": 1.638,
+      "midgrade": 1.857,
+      "premium": 1.901,
+      "diesel": 2.453
      }
     },
     {
@@ -802,12 +802,12 @@
      "region": "NS",
      "lat": 45.365,
      "lon": -63.2861,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.519,
-      "midgrade": 1.614,
-      "premium": 1.682,
-      "diesel": 2.188
+      "regular": 1.551,
+      "midgrade": 1.643,
+      "premium": 1.708,
+      "diesel": 2.204
      }
     },
     {
@@ -815,11 +815,11 @@
      "region": "QC",
      "lat": 48.0975,
      "lon": -77.7828,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.624,
       "midgrade": 1.838,
-      "premium": 1.873,
+      "premium": 1.88,
       "diesel": 2.549
      }
     },
@@ -828,12 +828,12 @@
      "region": "BC",
      "lat": 49.2827,
      "lon": -123.1207,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.702,
-      "midgrade": 1.894,
-      "premium": 1.965,
-      "diesel": 2.422
+      "regular": 1.748,
+      "midgrade": 1.931,
+      "premium": 2.012,
+      "diesel": 2.406
      }
     },
     {
@@ -841,12 +841,12 @@
      "region": "BC",
      "lat": 48.4284,
      "lon": -123.3656,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.728,
-      "midgrade": 1.919,
-      "premium": 1.996,
-      "diesel": 2.356
+      "regular": 1.725,
+      "midgrade": 1.915,
+      "premium": 1.993,
+      "diesel": 2.336
      }
     },
     {
@@ -854,7 +854,7 @@
      "region": "YT",
      "lat": 60.7212,
      "lon": -135.0568,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.749,
       "midgrade": 1.814,
@@ -867,12 +867,12 @@
      "region": "ON",
      "lat": 42.3149,
      "lon": -83.0364,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.471,
-      "midgrade": 1.696,
-      "premium": 1.782,
-      "diesel": 2.126
+      "regular": 1.526,
+      "midgrade": 1.729,
+      "premium": 1.832,
+      "diesel": 2.081
      }
     },
     {
@@ -880,12 +880,12 @@
      "region": "MB",
      "lat": 49.8951,
      "lon": -97.1384,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.407,
-      "midgrade": 1.549,
-      "premium": 1.68,
-      "diesel": 2.108
+      "regular": 1.386,
+      "midgrade": 1.527,
+      "premium": 1.647,
+      "diesel": 2.112
      }
     },
     {
@@ -893,12 +893,12 @@
      "region": "NS",
      "lat": 43.8375,
      "lon": -66.1174,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
-      "regular": 1.517,
-      "midgrade": 1.63,
-      "premium": 1.712,
-      "diesel": 2.181
+      "regular": 1.55,
+      "midgrade": 1.641,
+      "premium": 1.703,
+      "diesel": 2.197
      }
     },
     {
@@ -906,7 +906,7 @@
      "region": "NT",
      "lat": 62.454,
      "lon": -114.3718,
-     "date": "2026-12-03",
+     "date": "2026-12-04",
      "prices": {
       "regular": 1.569,
       "midgrade": 1.699,
